@@ -1,6 +1,5 @@
 # Virtual environment
 venv/
-.env
 
 # Database
 db.sqlite3
@@ -15,7 +14,6 @@ media/
 local_settings.py
 
 # IDE files
-.vscode/
 *.idea/
 
 # Compiled Python files
@@ -34,10 +32,11 @@ secret_key.txt
 __pycache__/
 
 # Ignore environment variables file
-.env
 
 # Ignore any other sensitive or unnecessary files
 *.bak
 *.swp
 *.swo
 *.DS_Store
+config.bat
+node_modules
